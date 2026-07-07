@@ -1,0 +1,20 @@
+----Paso 1-----
+-Primero para ejecutar el proyecto lo que tienes que hacer es colocar los dataset de Yelp (business y review) dentro de la carpeta data,
+y renombrarlos como business.json y review.json.
+
+----Paso 2-----
+Tener instalado python e instalar Matplotlib y pandas mediante los siguientes comandos:
+
+pip install pandas
+pip install matplotlib
+
+----Paso 3-----
+-Despues para poder ejecutar el proyecto entero solo tienes que desplegar docker con docker desktop y seguir los siguientes comandos en una terminal de bash:
+
+chmod +x Ejecucion_proyecto.sh
+./Ejecucion_proyecto.sh
+
+----Paso 4----
+-Una vez ejecutado el proyecto entero se te desplegará un menú en la terminal para poder ver las visualizaciones.(Para que te deje visualizar otro
+dashboard hay que cerrar el que esta abierto actualmente)
+
